@@ -12,7 +12,7 @@ O jogo é uma implementação clássica do "Jogo da Cobrinha", desenvolvido em *
 
 ## 🛠️ Arquitetura e Tecnologias
 
-[cite_start]O projeto foi organizado utilizando o padrão **MVC (Model-View-Controller)** para garantir um código limpo e modular[cite: 1]:
+O projeto foi organizado utilizando o padrão **MVC (Model-View-Controller)** para garantir um código limpo e modular:
 
 * **Linguagem:** Java (JDK)
 * **Interface:** Swing
@@ -21,9 +21,9 @@ O jogo é uma implementação clássica do "Jogo da Cobrinha", desenvolvido em *
 ### Estrutura de Pacotes
 Baseado na estrutura de diretórios do projeto:
 
-* [cite_start]`src/modelo`: Contém a lógica das entidades (ex: Cobra, Comida, Tabuleiro)[cite: 1].
-* [cite_start]`src/visao`: Responsável pela interface gráfica e renderização do jogo[cite: 1].
-* [cite_start]`src/controle`: Gerencia a entrada do usuário e a integração entre modelo e visão[cite: 1].
+* `src/modelo`: Contém a lógica das entidades (ex: Cobra, Comida, Tabuleiro).
+* `src/visao`: Responsável pela interface gráfica e renderização do jogo.
+* `src/controle`: Gerencia a entrada do usuário e a integração entre modelo e visão.
 
 ## 📋 Pré-requisitos
 
